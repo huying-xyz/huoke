@@ -129,7 +129,7 @@ APP_VERSION = 26.06.22
 SITE_NAME              = {$config['site_name']}
 SITE_NOTICE            = 我们会对生成的内容进行检测，如发现违反法律法规（包括但不限于色情、诈骗、赌博等），立即封禁相关账号，且不予退款。
 SITE_NOTICE_MOBILE     = 更多完整功能请用电脑访问
-SITE_NOTICE_POP        = "<font style="color: #07c160;font-size: 15px;font-weight: bolder;">获客大师 - 免费开源引流系统</font><br>GitHub：https://github.com/huying-xyz/huoke"
+SITE_NOTICE_POP        = "<font style="color: #07c160;font-size: 15px;font-weight: bolder;">获客大师免费开源引流系统</font><br>GitHub：https://github.com/huying-xyz/huoke"
 SITE_AVATAR            = https://20261688.oss-cn-hangzhou.aliyuncs.com/huoke/avatar.png
 SITE_LOGO              = https://20261688.oss-cn-hangzhou.aliyuncs.com/huoke/logo.png
 SITE_LOGO_MINI         = https://20261688.oss-cn-hangzhou.aliyuncs.com/huoke/logo_mini.png
@@ -178,7 +178,7 @@ WX_AESKEY              =
 DY_CLIENTKEY           = 
 DY_CLIENTSECRET        = 
 
-OPEN_URL               = 
+OPEN_URL               = https://open.huoke.xin/
 OPEN_APPID             = 
 OPEN_APPSECRET         = 
 
