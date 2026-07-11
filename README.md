@@ -1,15 +1,14 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/PHP-8.4-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/MySQL-5.7-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/ThinkPHP-8-67C23A?style=for-the-badge&logo=thinkphp&logoColor=white" alt="ThinkPHP">
-  <img src="https://img.shields.io/badge/uni--app-Vue3-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" alt="uni-app">
+  <h1 align="center">🚀 获客大师</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-5.7-4479A1?logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/ThinkPHP-8-67C23A?logo=thinkphp&logoColor=white" alt="ThinkPHP">
+  <img src="https://img.shields.io/badge/uni--app-Vue3-4FC08D?logo=vue.js&logoColor=white" alt="uni-app">
 
 </p>
 
-<p align="center">
-  <h1 align="center">🚀 获客大师</h1>
-
-  <p align="center">帮助个人、团队在 <b>抖音、快手、小红书</b> 等平台实现跨平台流量引导到微信私域。</p>
+  <p align="center">帮助个人、团队将 <b>抖音、快手、小红书</b> 等公域平台流量高效、便捷的引导到微信私域。</p>
 </p>
 
 ---
@@ -31,7 +30,7 @@
 - 创建、编辑、删除
 - 支持 `domain.com/c/{code}` 、 `domain.com/code/{code}` 和 `{code}.domain.com` 三种访问方式
 - 支持 **跳转微信、跳转网页、抖音卡片、快手卡片** 等多种渠道类型
-- 自定义卡片标题、描述、图标、落地页模板可视化DIY
+- 支持自定义卡片标题、描述、图标、落地页模板可视化DIY
 - 自动记录访问日志（设备 / 系统 / 浏览器 / IP）
 
 ### 📱 活码短链
